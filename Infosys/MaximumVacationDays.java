@@ -10,13 +10,14 @@ public class MaximumVacationDays {
             days[i+1] = arr[i];
         }
         days[M+1]= N+1;
-
+        
         int ans = 0;
         for(int left = 1;left<=M-K+1;left++){
             int right = left + K - 1;
             int len = days[right + 1] - days[left - 1] - 1;
             ans = Math.max(ans, len);
         }
+
         return ans;
     }
 
