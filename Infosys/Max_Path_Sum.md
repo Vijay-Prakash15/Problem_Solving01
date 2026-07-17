@@ -42,7 +42,7 @@ grid = [
 ]
 
 Output:
-33
+29
 Explanation
 
 One valid path is:
