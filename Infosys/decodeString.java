@@ -2,6 +2,7 @@ import java.util.*;
 
 class decodeString {
     static int MOD = 1000000007;
+    static int[] dp;
     public static int helper(String s, int i){
         int n = s.length();
         if(i == n){
@@ -9,6 +10,9 @@ class decodeString {
         }
         if(s.charAt(i) == '0'){
             return  0;
+        }
+        if(dp[i] != -1){
+            return dp[i];
         }
         //take 1
         int ways = helper(s, i+1) % MOD;
@@ -19,11 +23,14 @@ class decodeString {
                 ways = (ways + helper(s, i + 2)) % MOD;
             }
         }
-        return ways;
+        return dp[i] = ways;
     }
 
     public static int solve(String s) {
         // Write your solution here
+        int n = s.length();
+        dp = new int[n];
+        Arrays.fill(dp, -1);
         return helper(s, 0);
     }
 
