@@ -222,7 +222,7 @@ Legend: 🟢 Easy / Basic  🟡 Medium  🔴 Hard  |  🔒 = LeetCode Premium
 | [x] | Minimum Size Subarray Sum (209) | 🟡 | LeetCode | https://leetcode.com/problems/minimum-size-subarray-sum/ |
 | [ ] | Longest Sub-Array with Sum K | 🟢 | GFG | https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1 |
 | [ ] | Smallest Subarray with Sum Greater than X | 🟢 | GFG | https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1 |
-| [ ] | Maximum Erasure Value (1695) | 🟡 | LeetCode | https://leetcode.com/problems/maximum-erasure-value/ |
+| [x] | Maximum Erasure Value (1695) | 🟡 | LeetCode | https://leetcode.com/problems/maximum-erasure-value/ |
 | [ ] | Minimum Operations to Reduce X to Zero (1658) | 🟡 | LeetCode | https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/ |
 | [ ] | Books | 🟡 | Codeforces | https://codeforces.com/problemset/problem/279/B |
 | [ ] | Shortest Subarray with Sum at Least K (862) | 🔴 | LeetCode | https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/ |
